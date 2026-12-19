@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Anonymous read access to the public Red5 Pro Maven repositories (see README). Used by CI only. -->
+<settings xmlns="http://maven.apache.org/SETTINGS/1.1.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.1.0 http://maven.apache.org/xsd/settings-1.1.0.xsd">
+  <profiles>
+    <profile>
+      <id>red5pro-public</id>
+      <repositories>
+        <repository>
+          <id>red5pro-libs-release</id>
+          <url>https://red5pro.jfrog.io/red5pro/libs-release</url>
+          <releases><enabled>true</enabled></releases>
+          <snapshots><enabled>false</enabled></snapshots>
+        </repository>
+      </repositories>
+    </profile>
+  </profiles>
+  <activeProfiles>
+    <activeProfile>red5pro-public</activeProfile>
+  </activeProfiles>
+</settings>
