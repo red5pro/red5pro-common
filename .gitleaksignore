@@ -1,0 +1,6 @@
+# Reviewed false positives (gitleaks fingerprints). Each one is an example
+# ICE ufrag/password pair from a WebRTC session in a code comment of
+# SDPFactory.java, not a credential.
+0af211e3db53da8a64a32ca455e8534a4039ce3a:src/main/java/com/red5pro/media/sdp/SDPFactory.java:generic-api-key:285
+199af406d06fe6a8ad1cfb709aab800644639272:src/main/java/com/red5pro/media/sdp/SDPFactory.java:generic-api-key:285
+ef5430c3d5f4f5d214ff84c225a699513a21ed35:src/main/java/com/red5pro/media/sdp/SDPFactory.java:generic-api-key:298
